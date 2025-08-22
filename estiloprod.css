@@ -1,0 +1,35 @@
+body{
+    background-color: cornflowerblue;
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+}
+
+.grid-item{
+    background-color: blueviolet;
+    padding: 20px;
+}
+
+h1:hover{
+    background-color: aqua;
+    animation: mover 3s;
+}
+
+@keyframes mover{
+    0% {transform: translateX(0);}
+    50% {transform: translateY(50px);}
+    100% {transform: translateX(100px);}
+}
+
+@media (max-width: 600px){
+    
+    .contenedor{
+        flex-direction: column;
+    }
+    .caja{
+        width: 400px;
+    }
+}
